@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: black;
+        }
+
+        .container {
+            height: 600px;
+            width: 600px;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 70px;
+            margin: 100px auto;
+        }
+
+        .card {
+            text-align: center;
+            /* border: 2px dotted red; */
+            padding: 10px;
+        }
+
+        img {
+            height: 240px;
+            width: 240px;
+            border-radius: 50%;
+            font-weight: 600;
+            shape-outside: circle();
+            /* padding-bottom: 20px; */
+            /* width: 250px;
+            border-radius: 200px;
+            font-weight: 200; */
+            margin-top: 1px;
+            margin-bottom: 40px;
+
+        }
+        button{
+            color: white;
+            background-color: black;
+            border-radius: 20px;
+            font-size: 18px;
+            font-weight: 700;
+            padding: 10px 30px;
+            margin: 20px 50px;
+            display: block;
+
+        }
+        span{
+            font-size: 20px;
+            /* margin: 10px auto; */
+        }
+        button:hover{
+            cursor: pointer;
+            color: aqua;
+            background-color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <img src="./NK.png" alt="profile_img">
+            <h2>Nitin Kumar</h2>
+            <span>Scalerite. Pizza, CP.</span>
+            <button type="button">Follow Me</button>
+        </div>
+
+    </div>
+</body>
+
+</html>
